@@ -1,7 +1,7 @@
 # Static CGO_ENABLED=0 cross-compile on the DHI Go toolchain, scratch runtime,
 # nonroot. go.mod pins go 1.21; -mod=mod lets the current toolchain resolve as
 # needed while go.sum still pins every dependency version.
-FROM --platform=$BUILDPLATFORM dhi.io/golang:1.27.4-alpine-dev@sha256:9b43f1785e8de04a83360162daed0a43e5dcde6a1a5bf0a6f05d153ed5c006b2 AS builder
+FROM --platform=$BUILDPLATFORM dhi.io/golang:1.27.5-alpine-dev@sha256:fd230241190e489b8a5d13325e9df0ac2d2eba9eaa37883fc9ad76907f439fd7 AS builder
 
 ARG TARGETOS
 ARG TARGETARCH
